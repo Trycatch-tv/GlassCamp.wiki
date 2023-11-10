@@ -1,0 +1,87 @@
+# Historias de usuario priorizadas
+
+## Lista de bootcamps
+
+* **Nombre del usuario:** Usuario
+* **Objetivo:** Ver una lista de bootcamps
+* **Flujo principal:**
+    * El usuario visita la página de inicio del validador de bootcamps.
+    * El usuario selecciona la pestaña "Lista de bootcamps".
+    * El usuario ve una lista de bootcamps, organizados por tema, precio, duración, etc.
+
+## Perfil del bootcamp
+
+* **Nombre del usuario:** Usuario
+* **Objetivo:** Ver información detallada sobre un bootcamp
+* **Flujo principal:**
+    * El usuario visita la página de inicio del validador de bootcamps.
+    * El usuario selecciona la pestaña "Perfil del bootcamp".
+    * El usuario ve información detallada sobre un bootcamp, como el contenido del curso, los requisitos de entrada, la tasa de empleabilidad, etc.
+
+## Cuenta de usuarios
+
+* **Nombre del usuario:** Usuario
+* **Objetivo:** Crear una cuenta para interactuar con el validador de bootcamps
+* **Flujo principal:**
+    * El usuario visita la página de inicio del validador de bootcamps.
+    * El usuario selecciona la pestaña "Crear cuenta".
+    * El usuario ingresa su información personal y crea una contraseña.
+
+## Buscar bootcamps
+
+* **Nombre del usuario:** Usuario
+* **Objetivo:** Buscar bootcamps que cumplan con ciertos criterios
+* **Flujo principal:**
+    * El usuario visita la página de inicio del validador de bootcamps.
+    * El usuario selecciona la pestaña "Buscar bootcamps".
+    * El usuario ingresa criterios de búsqueda, como tema, precio, duración, etc.
+    * El usuario ve una lista de bootcamps que cumplen con los criterios de búsqueda.
+
+## Ranking de bootcamps
+
+* **Nombre del usuario:** Usuario
+* **Objetivo:** Ver un ranking de bootcamps
+* **Flujo principal:**
+    * El usuario visita la página de inicio del validador de bootcamps.
+    * El usuario selecciona la pestaña "Ranking de bootcamps".
+    * El usuario ve un ranking de bootcamps, ordenados por tasa de empleabilidad, precio, etc.
+
+## Reviews del bootcamp
+
+* **Nombre del usuario:** Usuario
+* **Objetivo:** Leer reviews de bootcamps
+* **Flujo principal:**
+    * El usuario visita la página de inicio del validador de bootcamps.
+    * El usuario selecciona la pestaña "Reviews del bootcamp".
+    * El usuario ve reviews de bootcamps, escritas por usuarios.
+
+## Scraping de referencias
+
+* **Nombre del usuario:** **Validador de bootcamps**
+* **Objetivo:** Obtener información de fuentes externas
+* **Flujo principal:**
+    * El validador de bootcamps scrapea información de fuentes externas, como LinkedIn, para obtener información sobre los bootcamps.
+
+## Estado del bootcamp (verificado o no)
+
+* **Nombre del usuario:** Usuario
+* **Objetivo:** Ver el estado de verificación de un bootcamp
+* **Flujo principal:**
+    * El usuario visita la página de inicio del validador de bootcamps.
+    * El usuario selecciona la pestaña "Perfil del bootcamp".
+    * El usuario ve el estado de verificación de un bootcamp.
+
+## Backoffice administrador
+
+* **Nombre del usuario:** Administrador
+* **Objetivo:** Administrar el validador de bootcamps
+* **Flujo principal:**
+    * El administrador se registra en el backoffice.
+    * El administrador puede agregar, editar o eliminar bootcamps.
+    * El administrador puede administrar las reviews de bootcamps.
+
+# Atributos de calidad
+
+* **Funcionalidad:** El validador de bootcamps debe proporcionar la información que los usuarios necesitan para tomar una decisión informada.
+* **Usabilidad:** El validador de bootcamps debe ser fácil de usar y navegar.
+* **Mantenibilidad:** El validador de bootcamps debe ser fácil de mantener y actualizar.
