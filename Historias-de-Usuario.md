@@ -1,5 +1,3 @@
-# Historias de usuario priorizadas
-
 ## Lista de bootcamps
 
 * **Nombre del usuario:** Usuario
