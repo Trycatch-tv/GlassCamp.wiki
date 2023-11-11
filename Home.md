@@ -3,3 +3,7 @@
 - BootRanker
 - BootScorer
 - BootLister
+- BootCampRanker
+- Bootcampscanner
+- bootcamspy
+- bootcamscam
