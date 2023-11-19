@@ -30,6 +30,7 @@ Tecnologías:
 - Docker
 - AWS
 - Jenkins | Github Actions
+- Auth0
 
 Scraping:
 
