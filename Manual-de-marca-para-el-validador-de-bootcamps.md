@@ -1,6 +1,3 @@
-<h1 align="center">
-Manual de marca para el validador de bootcamps
-</h1>
 <h2 align="center">Introducción</h2>
 Un manual de marca es un documento que recoge las directrices y comportamientos de la imagen corporativa de una empresa o negocio. Este documento es esencial para garantizar la correcta aplicación del logotipo y su simbología en todos los soportes, tanto gráficos, físicos, audiovisuales o interactivos. Algunos de los elementos que suelen incluirse en un manual de marca son:
 * Filosofía y valores de la marca: Define la misión, visión y valores de la empresa, así como su personalidad y tono de comunicación.
