@@ -1,6 +1,6 @@
 **Protocolo de Resolución de Conflictos del Proyecto DevLatam - Patrocinado por Metadiction Solutions SAS**
 
-![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/21ad670b-8649-4905-a5ae-076941bb7d4f)
+![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/42ec2091-09a1-443c-a239-32d87ad003bf)
 
 **Objetivo:**
 El Protocolo de Resolución de Conflictos tiene como objetivo proporcionar un marco efectivo y justo para abordar y resolver conflictos dentro de la comunidad del Proyecto DevLatam, respaldado por Metadiction Solutions SAS. Este protocolo busca mantener un ambiente colaborativo y armonioso para todos los participantes.
