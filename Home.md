@@ -27,5 +27,6 @@
 - BootcampChooseWell 
 - GlassCamp
 
-# GlassCamp el nuevo nombre de nuestro proyecto [24/11/2023]
+# GlassCamp el nuevo nombre de nuestro proyecto 
+[24/11/2023]
 ![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/ed900b0a-978a-473f-adee-a5663c7ddaf7)
