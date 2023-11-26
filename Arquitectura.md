@@ -40,3 +40,5 @@ Scraping:
 Base de datos
 
 - [Diagrama de la base de datos](https://dbdiagram.io/d/Validador-Bootcamps-655c27483be1495787650847)
+
+![Validador Bootcamps](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/d568b9df-03cd-427d-b0f0-1226fe3bb3a3)
