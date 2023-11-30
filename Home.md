@@ -11,9 +11,6 @@
 
 
 
-## Pasos
-
-- [ ] Crear issues para empezar el desarrollo.
 
 #### Ideas de nombres para el Validador de Bootcamps:
 
