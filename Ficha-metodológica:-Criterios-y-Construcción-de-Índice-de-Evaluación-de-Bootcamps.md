@@ -14,7 +14,7 @@
 * Datos tasas éxito, empleo, salarios
 ## Modelo y condiciones
 * Modalidad, duración y temario
-* Requisitos y exámenes admisión
+* Requisitos y exámenes de admisión
 * Políticas de pago y salida
 ## Transparencia
 * Datos públicos verificables
