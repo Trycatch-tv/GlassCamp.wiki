@@ -24,22 +24,13 @@
 Colaboración de Orli:
 
 # Proceso para evaluar un bootcamp
-El proceso para evaluar un bootcamp puede constar de los siguientes
-pasos:
+El proceso para evaluar un bootcamp puede constar de los siguientes pasos:
 ## 1. Revisión de la información del bootcamp
-El primer paso es revisar la información del bootcamp, que incluye el
-programa, el profesorado, la metodología, los costos, etc. Esta información
-se puede encontrar en la página web del bootcamp, en las redes sociales, o
-en las reseñas de estudiantes.
+El primer paso es revisar la información del bootcamp, que incluye el programa, el profesorado, la metodología, los costos, etc. Esta información se puede encontrar en la página web del bootcamp, en las redes sociales, o en las reseñas de estudiantes.
 ## 2. Visita al bootcamp
-En algunos casos, los evaluadores pueden visitar el bootcamp para
-conocerlo de primera mano. Esto les permite observar el ambiente de
-aprendizaje, las instalaciones, y la interacción entre el profesorado y los
-estudiantes.
+En algunos casos, los evaluadores pueden visitar el bootcamp para conocerlo de primera mano. Esto les permite observar el ambiente de aprendizaje, las instalaciones, y la interacción entre el profesorado y los estudiantes.
 ## 3. Entrevistas con estudiantes y profesores
-Los evaluadores suelen entrevistar a estudiantes y profesores para obtener
-su opinión sobre el bootcamp. Esto les permite obtener una perspectiva
-más completa de la experiencia de los participantes.
+Los evaluadores suelen entrevistar a estudiantes y profesores para obtener su opinión sobre el bootcamp. Esto les permite obtener una perspectiva más completa de la experiencia de los participantes.
 ## 4. Evaluación del bootcamp
 Los evaluadores utilizan criterios establecidos para evaluar el bootcamp.
 Estos criterios pueden variar en función de los objetivos de la evaluación.
