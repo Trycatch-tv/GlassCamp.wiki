@@ -3,9 +3,9 @@
 # Propuesta de Índice
 ## Experiencia formativa
 * Metodología y enfoque práctico
-* Contenido alineado a demanda mercado
-* Perfiles y calificación docentes
-* Acompañamiento inserción laboral
+* Contenido alineado a la demanda mercado
+* Perfiles y calificación de los docentes
+* Acompañamiento en la inserción laboral
 * Espacios de interacción y networking
 ## Resultados comprobables
 * Proyectos finales disponibles
