@@ -21,7 +21,8 @@
 * Cuentas validadas en redes sociales
 * Reviews de terceros integradas
 
-Colaboración de Orli:
+
+# __Colaboración de Orli:
 
 # Proceso para evaluar un bootcamp
 El proceso para evaluar un bootcamp puede constar de los siguientes pasos:
