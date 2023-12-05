@@ -20,3 +20,87 @@
 * Datos públicos verificables
 * Cuentas validadas en redes sociales
 * Reviews de terceros integradas
+
+Colaboración de Orli:
+Proceso para evaluar un bootcamp
+El proceso para evaluar un bootcamp puede constar de los siguientes
+pasos:
+1. Revisión de la información del bootcamp
+El primer paso es revisar la información del bootcamp, que incluye el
+programa, el profesorado, la metodología, los costos, etc. Esta información
+se puede encontrar en la página web del bootcamp, en las redes sociales, o
+en las reseñas de estudiantes.
+2. Visita al bootcamp
+En algunos casos, los evaluadores pueden visitar el bootcamp para
+conocerlo de primera mano. Esto les permite observar el ambiente de
+aprendizaje, las instalaciones, y la interacción entre el profesorado y los
+estudiantes.
+3. Entrevistas con estudiantes y profesores
+Los evaluadores suelen entrevistar a estudiantes y profesores para obtener
+su opinión sobre el bootcamp. Esto les permite obtener una perspectiva
+más completa de la experiencia de los participantes.
+4. Evaluación del bootcamp
+Los evaluadores utilizan criterios establecidos para evaluar el bootcamp.
+Estos criterios pueden variar en función de los objetivos de la evaluación.
+En este caso, los criterios podrían ser los siguientes:
+● Calidad de la enseñanza: El profesorado es competente y cualificado,
+y utiliza métodos de enseñanza efectivos.
+● Contenido del bootcamp: El contenido del bootcamp es relevante y
+actualizado, y cubre los temas necesarios para adquirir las
+habilidades necesarias.
+● Efectividad de los métodos de enseñanza: Los métodos de enseñanza
+utilizados son eficientes y efectivos para que los estudiantes
+aprendan.
+● Infraestructura y recursos disponibles: Las instalaciones y los
+recursos disponibles son adecuados para el aprendizaje.
+● Empleabilidad: Los estudiantes que han completado el bootcamp
+tienen éxito en el mercado laboral.
+Historia de usuario para este proyecto
+Nombre del usuario: Evaluador/Experto, Administrador
+Objetivo: Evaluar un bootcamp según criterios establecidos
+Flujo principal:
+1. El evaluador visita la página de inicio del validador de bootcamps.
+2. El evaluador selecciona la pestaña "Lista de bootcamps".
+3. El evaluador ve una lista de bootcamps, organizados por tema, precio,
+duración, etc.
+4. El evaluador selecciona un bootcamp sin calificaciones.
+5. El evaluador da click en "Evaluar".
+6. El evaluador pasa por cada una de las categorías y da su puntaje
+según los criterios establecidos.
+7. El evaluador da click en "Enviar evaluación".
+Esta historia de usuario es clara y concisa. Describe los pasos necesarios
+para que un evaluador evalúe un bootcamp. Sin embargo, hay algunas cosas
+que se podrían mejorar:
+● Se podría especificar qué tipo de evaluadores pueden realizar esta
+acción. En este caso, se podría indicar que los evaluadores pueden
+ser expertos en el sector tecnológico, estudiantes que han realizado
+el bootcamp o administradores del validador de bootcamps.
+● Se podría especificar qué criterios se utilizan para evaluar los
+bootcamps. Esto ayudaría a garantizar que las evaluaciones sean
+coherentes y comparables.
+Cómo implementar esta historia de usuario
+Para implementar esta historia de usuario, se necesitaría crear una interfaz
+de usuario que permita a los evaluadores realizar las siguientes acciones:
+● Buscar bootcamps: Los evaluadores deben poder buscar bootcamps
+por tema, precio, duración, etc.
+● Ver información sobre un bootcamp: Los evaluadores deben poder
+ver información sobre un bootcamp, como el programa, el
+profesorado, la metodología, los costes, etc.
+● Evaluar un bootcamp: Los evaluadores deben poder evaluar un
+bootcamp según los criterios establecidos.
+La interfaz de usuario también debe proporcionar información sobre los
+criterios utilizados para evaluar los bootcamps. Esto ayudará a los
+evaluadores a realizar evaluaciones coherentes y comparables.
+Consideraciones adicionales
+Además de los pasos descritos anteriormente, también se podría considerar
+realizar los siguientes pasos para mejorar la calidad de las evaluaciones:
+● Validar las evaluaciones: Las evaluaciones podrían ser validadas por
+un comité de expertos para garantizar que sean precisas y objetivas.
+● Recopilar comentarios: Los evaluadores podrían proporcionar
+comentarios sobre su experiencia de evaluación. Estos comentarios
+podrían utilizarse para mejorar el proceso de evaluación.
+Conclusión
+El proceso para evaluar un bootcamp es un proceso complejo que requiere
+la participación de evaluadores cualificados. La historia de usuario descrita
+anteriormente es un buen punto de partida para implementar un proceso
+de evaluación eficaz
