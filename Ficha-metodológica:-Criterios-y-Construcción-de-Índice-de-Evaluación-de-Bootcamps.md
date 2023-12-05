@@ -22,7 +22,7 @@
 * Reviews de terceros integradas
 
 
-# __Colaboración de Orli:
+## _Colaboración de Orli:_
 
 # Proceso para evaluar un bootcamp
 El proceso para evaluar un bootcamp puede constar de los siguientes pasos:
