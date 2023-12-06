@@ -1,11 +1,12 @@
 <en construcción>
+# Unidad de análisis
 
 # Propuesta de Índice
 ## Resultados comprobables
-* Proyectos finales disponibles
+* Tasas de éxito: empleos conseguidos, salarios promedio logrados, velocidad de empleabilidad luego de graduación.
 * Convenios con empresas
 * Testimonios y reseñas verificadas
-* Tasas de éxito: empleos conseguidos, salarios promedio logrados, velocidad de empleabilidad luego de graduación.
+* Proyectos finales disponibles
 ## Transparencia
 * Datos públicos verificables
 * Cuentas validadas en redes sociales
@@ -17,9 +18,9 @@
 * Acompañamiento en la inserción laboral
 * Espacios de interacción y networking
 ## Modelo y condiciones
+* Políticas de pago y salida
 * Modalidad, duración y temario
 * Requisitos y exámenes de admisión
-* Políticas de pago y salida
 
 
 
