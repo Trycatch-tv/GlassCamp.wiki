@@ -11,7 +11,7 @@
 * Proyectos finales disponibles
 * Convenios con empresas
 * Testimonios y reseñas verificadas
-* Datos tasas éxito, empleo, salarios, velocidad de empleabilidad
+* Tasas de éxito: empleos conseguidos, salarios promedio logrados, velocidad de empleabilidad luego de graduación.
 ## Modelo y condiciones
 * Modalidad, duración y temario
 * Requisitos y exámenes de admisión
