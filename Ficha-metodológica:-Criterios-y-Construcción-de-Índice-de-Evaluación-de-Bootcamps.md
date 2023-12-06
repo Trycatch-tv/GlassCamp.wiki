@@ -75,3 +75,6 @@ Además de los pasos descritos anteriormente, también se podría considerar rea
 # Conclusión
 El proceso para evaluar un bootcamp es un proceso complejo que requiere la participación de evaluadores cualificados. La historia de usuario descrita
 anteriormente es un buen punto de partida para implementar un proceso de evaluación eficaz
+
+## colaboración de SingleMomsEnjoyer: 
+seria bueno medir cuantos de esos que consiguieron el empleo con buen sueldo tienen un background en tecnologia, o si vienen de alguna otra rama que no tiene nada que ver con tech.
