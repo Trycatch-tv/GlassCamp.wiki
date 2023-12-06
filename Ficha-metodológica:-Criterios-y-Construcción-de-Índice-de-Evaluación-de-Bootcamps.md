@@ -1,25 +1,25 @@
 <en construcción>
 
 # Propuesta de Índice
+## Resultados comprobables
+* Proyectos finales disponibles
+* Convenios con empresas
+* Testimonios y reseñas verificadas
+* Tasas de éxito: empleos conseguidos, salarios promedio logrados, velocidad de empleabilidad luego de graduación.
+## Transparencia
+* Datos públicos verificables
+* Cuentas validadas en redes sociales
+* Reviews de terceros integradas
 ## Experiencia formativa
 * Metodología y enfoque práctico
 * Contenido alineado a la demanda mercado
 * Perfiles y calificación de los docentes
 * Acompañamiento en la inserción laboral
 * Espacios de interacción y networking
-## Resultados comprobables
-* Proyectos finales disponibles
-* Convenios con empresas
-* Testimonios y reseñas verificadas
-* Tasas de éxito: empleos conseguidos, salarios promedio logrados, velocidad de empleabilidad luego de graduación.
 ## Modelo y condiciones
 * Modalidad, duración y temario
 * Requisitos y exámenes de admisión
 * Políticas de pago y salida
-## Transparencia
-* Datos públicos verificables
-* Cuentas validadas en redes sociales
-* Reviews de terceros integradas
 
 
 
