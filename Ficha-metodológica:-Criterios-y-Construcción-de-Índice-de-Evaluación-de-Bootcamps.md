@@ -16,13 +16,13 @@
 * Ediciones realizadas
 * Cupos por cohorte
 
-## Fuentes de información:
-### Primarias:
+# Fuentes de información:
+## Primarias:
 * página web del bootcamp (si la tiene)
 * brochure en pdf o e físico (si lo tiene)
 * 
 
-### Secundarias:
+## Secundarias:
 * directorios, listados o rankings de otras entidades
 * 
 
