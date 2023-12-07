@@ -9,7 +9,7 @@
 * Áreas temáticas (desarrollo web, data science, etc)
 * Modalidad (presencial, online, blended)
 * Duración de los programas
-Operación:
+## Operación:
 * Tipo de organización (startup, universidad, instituto, joint venture, otros)
 * Año de fundación
 * Frecuencia de apertura (Anual, Semestral, Trimestral, Contínuo --siempre abierto--)
