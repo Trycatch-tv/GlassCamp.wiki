@@ -1,6 +1,16 @@
 <en construcción>
 # Unidad de análisis
-Unidad: Bootcamp
+###Unidad: Bootcamp
+Datos básicos:
+* Nombre del bootcamp
+* URL de la página web
+* País/Ciudad
+* Contacto (email/teléfono)
+* Fundación (año)
+* Tipo de organización (startup, universidad, instituto)
+* Áreas temáticas (desarrollo web, data science, etc)
+* Modalidad (presencial, online, blended)
+* Duración de los programas
 ## Fuentes de información:
 ### Primarias:
 * página web del bootcamp (si la tiene)
