@@ -1,6 +1,6 @@
 <en construcción>
 # Unidad de análisis
-###m Unidad: Bootcamp
+### Unidad: Bootcamp
 Datos básicos:
 * Nombre del bootcamp
 * URL de la página web
