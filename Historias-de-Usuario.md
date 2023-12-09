@@ -71,7 +71,7 @@
     * El evaluador da click en "Evaluar".
     * El evaluador pasa por cada una de las categorías y da su puntaje según los criterios establecidos.
     * El evaluador da click en "Enviar evaluación".
-* **Notas:** Especificar tipo de evaluadores (pueden ser expertos en el sector tecnológico, estudiantes que han realizado el bootcamp o administradores/moderadores). Criterios que se utilizan para evaluar los bootcamps en construcción.
+* **Notas:** Especificar tipo de evaluadores (pueden ser expertos en el sector tecnológico, estudiantes que han realizado el bootcamp o administradores/moderadores). Criterios que se utilizan para evaluar los bootcamps en la Wiki.
 
 ## Estado del bootcamp (verificado o no)
 
