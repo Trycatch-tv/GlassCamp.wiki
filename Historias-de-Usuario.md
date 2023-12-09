@@ -60,6 +60,19 @@
 * **Flujo principal:**
     * El validador de bootcamps scrapea información de fuentes externas, como LinkedIn, para obtener información sobre los bootcamps.
 
+## Evaluar un bootcamp
+* **Nombre del usuario:** Evaluador/Experto, Administrador
+* **Objetivo:** Evaluar un bootcamp según criterios establecidos
+* **Flujo principal:**
+    * El evaluador visita la página de inicio del validador de bootcamps.
+    * El evaluador selecciona la pestaña "Lista de bootcamps".
+    * El evaluador ve una lista de bootcamps, organizados por tema, precio, duración, etc.
+    * El evaluador selecciona un bootcamp sin calificaciones.
+    * El evaluador da click en "Evaluar".
+    * El evaluador pasa por cada una de las categorías y da su puntaje según los criterios establecidos.
+    * El evaluador da click en "Enviar evaluación".
+* **Notas:** Especificar tipo de evaluadores (pueden ser expertos en el sector tecnológico, estudiantes que han realizado el bootcamp o administradores/moderadores). Criterios que se utilizan para evaluar los bootcamps en construcción.
+
 ## Estado del bootcamp (verificado o no)
 
 * **Nombre del usuario:** Usuario
