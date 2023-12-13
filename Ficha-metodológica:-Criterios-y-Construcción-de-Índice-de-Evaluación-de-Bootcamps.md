@@ -1,20 +1,20 @@
 <en construcción>
 # Unidad de análisis: Bootcamp
 ### Información básica:
-* Nombre del bootcamp
-* URL de la página web
-* País/Ciudad
-* Contacto (email/teléfono)
+* Nombre del bootcamp: Texto con el nombre completo
+* URL: Link a la página web
+* País/Ciudad: Menú desplegable para seleccionar
+* Contacto: Email de contacto / Teléfono
 ### Detalles:
-* Áreas temáticas (desarrollo web, data science, etc)
-* Modalidad (presencial, online, blended)
-* Duración de los programas
+* Áreas temáticas: Multiselección (desarrollo web, data science, ciberseguridad, etc)
+* Modalidad: Menú (presencial, online, blended)
+* Duración: Número + unidades (semanas/meses)
 ### Operación:
-* Tipo de organización (startup, universidad, instituto, joint venture, otros)
-* Año de fundación
-* Frecuencia de apertura (Anual, Semestral, Trimestral, Contínuo --siempre abierto--)
-* Ediciones realizadas
-* Cupos por cohorte
+* Tipo organización: Menú (startup, universidad, instituto, empresa, ONG)
+* Año fundación: Número (YYYY)
+* Frecuencia apertura: Menú (anual, semestral, trimestral, continuo)
+* Ediciones realizadas: Número
+* Cupos por cohorte: Número
 
 # Fuentes de información:
 ## Primarias:
