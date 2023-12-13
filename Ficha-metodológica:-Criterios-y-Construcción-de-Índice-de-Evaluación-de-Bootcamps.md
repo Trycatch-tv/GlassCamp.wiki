@@ -26,28 +26,63 @@
 * directorios, listados o rankings de otras entidades
 * 
 
-# Propuesta de Índice
+# Dimensiones:
 ## Resultados comprobables
-* Tasas de éxito: empleos conseguidos, salarios promedio logrados, velocidad de empleabilidad luego de graduación.
-* Convenios con empresas
-* Testimonios y reseñas verificadas
-* Proyectos finales disponibles
+Mide los resultados concretos del bootcamp en términos de empleabilidad, salarios, convenios con empresas y evidencias de proyectos de estudiantes. Categorías y variables:
+* Tasas de éxito (empleos conseguidos, salarios promedio logrados, velocidad de empleabilidad luego de graduación)
+   * % empleabilidad después de 3 meses
+   * % empleabilidad después de 6 meses
+   * Salario promedio conseguido
+   * Tiempo promedio para emplearse
+* Convenios con empresas:
+   * Número de convenios vigentes
+   * Listado de empresas convenio
+* Testimonios y reseñas verificadas:
+   * Número de testimonios
+   * Calificación promedio (1-5)
+* Proyectos finales disponibles:
+   * Link a portfolio proyectos
 ## Transparencia
-* Datos públicos verificables
-* Cuentas validadas en redes sociales
-* Reviews de terceros integradas
+Evalúa la disponibilidad pública de información verificable sobre el bootcamp, incluyendo datos cuantitativos, redes sociales validadas y revisiones de terceros. Categorías y variables:
+* Datos públicos verificables:
+   * % del índice con datos públicos
+* Cuentas validadas en redes sociales:
+   * Verificación de redes (Sí/No)
+* Reviews de terceros integradas:
+   * Número de reviews externos
+   * Calificación promedio (1-5)
 ## Experiencia formativa
-* Metodología y enfoque práctico
-* Contenido alineado a la demanda mercado
-* Acompañamiento en la inserción laboral
-* Perfiles y calificación de los docentes
-* Espacios de interacción y networking
+Analiza aspectos cualitativos de la propuesta educativa como la metodología, el contenido, el equipo docente, apoyo para la inserción laboral y espacios de interacción. Categorías y variables:
+* Metodología y enfoque práctico:
+   * Descripción del enfoque metodológico (uno a uno, grupal, autoaprendizaje)
+   * % práctica vs % teoría
+   * Pedagogía
+* Contenido alineado a la demanda mercado:
+   * Descripción de alineación contenido
+   * Periodicidad de actualización del temario
+* Acompañamiento en la inserción laboral:
+   * Descripción de servicios
+   * Duración del acompañamiento
+* Perfiles y calificación de los docentes:
+   * Años de experiencia
+   * % docentes en la industria
+* Espacios de interacción y networking:
+   * Descripción de espacios
+   * Frecuencia de encuentros
 ## Modelo y condiciones
-* Políticas de pago y salida
-* Modalidad, duración y temario
-* Requisitos y exámenes de admisión
+Describe el modelo operativo del bootcamp, incluyendo la modalidad de estudios, duración, requisitos de admisión y políticas (pagos, salida de programa, etc). Categorías y variables:
+* Políticas de pago y salida:
+   * Costo total
+   * Descripción de política de pagos
+   * Descripción de salida programa
+* Duración:
+   * Horas totales
+   * Duración en semanas/meses
+* Requisitos admisión:
+   * Descripción de requisitos
+   * Examen de admisión (Sí/No)
 
-
+# Propuesta de Índice
 
 ## _Colaboración de Orli:_
 
