@@ -26,6 +26,8 @@
 * directorios, listados o rankings de otras entidades
 * 
 
+# Propuesta de Índice
+
 # Dimensiones:
 ## Resultados comprobables
 Mide los resultados concretos del bootcamp en términos de empleabilidad, salarios, convenios con empresas y evidencias de proyectos de estudiantes. Categorías y variables:
@@ -82,7 +84,7 @@ Describe el modelo operativo del bootcamp, incluyendo la modalidad de estudios, 
    * Descripción de requisitos
    * Examen de admisión (Sí/No)
 
-# Propuesta de Índice
+
 
 ## _Colaboración de Orli:_
 
