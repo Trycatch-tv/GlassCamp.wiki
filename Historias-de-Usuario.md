@@ -96,3 +96,6 @@
 * **Funcionalidad:** El validador de bootcamps debe proporcionar la información que los usuarios necesitan para tomar una decisión informada.
 * **Usabilidad:** El validador de bootcamps debe ser fácil de usar y navegar.
 * **Mantenibilidad:** El validador de bootcamps debe ser fácil de mantener y actualizar.
+
+# Fuentes
+* [La disrupción del talento: El advenimiento de los bootcamps de programación y el futuro de las habilidades digitales](https://publications.iadb.org/es/la-disrupcion-del-talento-el-advenimiento-de-los-bootcamps-de-programacion-y-el-futuro-de-las)
