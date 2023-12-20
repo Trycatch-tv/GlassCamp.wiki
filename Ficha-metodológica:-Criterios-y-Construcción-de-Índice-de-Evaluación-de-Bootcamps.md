@@ -1,32 +1,4 @@
 <en construcción>
-# Unidad de análisis: Bootcamp y Programa de Bootcamp
-### Información básica:
-* Nombre del bootcamp: Texto con el nombre completo
-* URL: Link a la página web
-* País/Ciudad: Menú desplegable para seleccionar
-* Contacto: Email de contacto / Teléfono
-
-### Detalles:
-* Áreas temáticas/Programa: Multiselección (desarrollo web, data science, ciberseguridad, etc)
-* Modalidad: Menú (presencial, online, blended)
-* Duración: Número + unidades (semanas/meses)
-### Operación:
-* Tipo organización: Menú (startup, universidad, instituto, empresa, ONG)
-* Año fundación: Número (YYYY)
-* Frecuencia apertura: Menú (anual, semestral, trimestral, continuo)
-* Ediciones realizadas: Número
-* Cupos por cohorte: Número
-
-# Fuentes de información:
-## Primarias:
-* página web del bootcamp (si la tiene)
-* brochure en pdf o e físico (si lo tiene)
-* 
-
-## Secundarias:
-* directorios, listados o rankings de otras entidades
-* 
-
 # Propuesta de Índice
 
 ## Dimensiones:
@@ -66,6 +38,34 @@ Variables:
 * **Detalles del bootcamp:** Acerca de..., Historia, etc.
 * **Testimonios verificados:** Experiencias validadas de estudiantes y egresados.
 * **Revisiones / Reviews independientes:** Análisis de expertos académicos o sectoriales externos.
+
+# Unidad de análisis: Bootcamp y Programa de Bootcamp
+### Información básica:
+* Nombre del bootcamp: Texto con el nombre completo
+* URL: Link a la página web
+* País/Ciudad: Menú desplegable para seleccionar
+* Contacto: Email de contacto / Teléfono
+
+### Detalles:
+* Áreas temáticas/Programa: Multiselección (desarrollo web, data science, ciberseguridad, etc)
+* Modalidad: Menú (presencial, online, blended)
+* Duración: Número + unidades (semanas/meses)
+### Operación:
+* Tipo organización: Menú (startup, universidad, instituto, empresa, ONG)
+* Año fundación: Número (YYYY)
+* Frecuencia apertura: Menú (anual, semestral, trimestral, continuo)
+* Ediciones realizadas: Número
+* Cupos por cohorte: Número
+
+# Fuentes de información:
+## Primarias:
+* página web del bootcamp (si la tiene)
+* brochure en pdf o e físico (si lo tiene)
+* 
+
+## Secundarias:
+* directorios, listados o rankings de otras entidades
+* 
 
 
 # _Versiones anteriores:_
