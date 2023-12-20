@@ -1,5 +1,5 @@
 <en construcción>
-# Unidad de análisis: Programa de Bootcamp y Bootcamp
+# Unidad de análisis: Bootcamp y Programa de Bootcamp
 ### Información básica:
 * Nombre del bootcamp: Texto con el nombre completo
 * URL: Link a la página web
@@ -7,7 +7,7 @@
 * Contacto: Email de contacto / Teléfono
 
 ### Detalles:
-* Áreas temáticas: Multiselección (desarrollo web, data science, ciberseguridad, etc)
+* Áreas temáticas/Programa: Multiselección (desarrollo web, data science, ciberseguridad, etc)
 * Modalidad: Menú (presencial, online, blended)
 * Duración: Número + unidades (semanas/meses)
 ### Operación:
@@ -29,25 +29,25 @@
 
 # Propuesta de Índice
 
-# Dimensiones:
-##  Efectividad:
+## Dimensiones:
+## Efectividad:
 Mide los resultados tangibles del bootcamp respecto a la empleabilidad y remuneraciones de sus egresados. Respondería la pregunta: 
 * ¿En cuánto tiempo consiguen trabajo los egresados y cuánto ganan?
-##  Inversión:
+## Inversión:
 Analiza los costos totales del programa y opciones de financiamiento disponibles. Respondería la pregunta: 
 * ¿Cuánto cuesta el programa y qué apoyos económicos existen?
-##  Formación:
+## Formación:
 Examina en profundidad los elementos centrales de la experiencia formativa provista. Respondería la pregunta: 
 * ¿Cómo es el contenido, metodología y equipo docente?
-##  Acompañamiento:
+## Acompañamiento:
 Explora la mentoría y apoyo que se brinda al estudiante durante el proceso de formación y al graduarse. Respondería la pregunta: 
-* ¿Qué tipo de guiía y soporte recibe el estudiante?
-##  Confiabilidad:
+* ¿Qué tipo de guía y soporte recibe el estudiante?
+## Confiabilidad:
 Evalúa el nivel de datos auditables, testimonios verificables y revisiones independientes con que cuenta el bootcamp. Respondería la pregunta: 
 * ¿Qué tan transparentes y verificables son los datos disponibles?
 
 
-#  _Versiones anteriores:
+# _Versiones anteriores:_
 ### Resultados comprobables
 Mide los resultados concretos del bootcamp en términos de empleabilidad, salarios, convenios con empresas y evidencias de proyectos de estudiantes. Categorías y variables:
 * Tasas de éxito (empleos conseguidos, salarios promedio logrados, velocidad de empleabilidad luego de graduación)
