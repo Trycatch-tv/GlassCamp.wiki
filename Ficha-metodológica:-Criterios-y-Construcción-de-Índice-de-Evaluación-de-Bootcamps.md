@@ -39,27 +39,27 @@ Variables:
 ### Inversión:
 Analiza los costos totales del programa y opciones de financiamiento disponibles. Respondería la pregunta: _¿Cuánto cuesta el programa y qué apoyos económicos existen?_
 Variables:
-* Costo total: Valor completo del programa.
-* Financiamiento: Alternativas de apoyo económico ofrecidas.
+* **Costo total:** Valor completo del programa.
+* **Financiamiento:** Alternativas de apoyo económico ofrecidas.
 ### Formación:
 Examina en profundidad los elementos centrales de la experiencia formativa provista. Respondería la pregunta: _¿Cómo es el contenido, metodología y equipo docente?_
 Variables:
-* Plan de Estudios: Temas, profundidad y duración del programa formativo.
-* Enfoque educativo: Métodos y balance teórico-práctico de enseñanza.
-* Equipo docente: Perfil y experiencia del claustro.
+* **Plan de Estudios:** Temas, profundidad y duración del programa formativo.
+* **Enfoque educativo:** Métodos y balance teórico-práctico de enseñanza.
+* **Equipo docente:** Perfil y experiencia del claustro.
 ### Acompañamiento:
 Explora la mentoría y apoyo que se brinda al estudiante durante el proceso de formación y al graduarse. Respondería la pregunta: _¿Qué tipo de guía y soporte recibe el estudiante?_
 Variables:
-* Mentoría: Mecanismos de guía durante la formación.
-* Networking: Espacios de contacto con sector empresarial.
-* Inserción Laboral: Talleres y bolsas para apoyar colocación.
-* Seguimiento: Monitoreo de graduados para guiarlos.
+* **Mentoría:** Mecanismos de guía durante la formación.
+* **Networking:** Espacios de contacto con sector empresarial.
+* **Inserción Laboral:** Talleres y bolsas para apoyar colocación.
+* **Seguimiento:** Monitoreo de graduados para guiarlos.
 ### Confiabilidad:
 Evalúa el nivel de datos auditables, testimonios verificables y revisiones independientes con que cuenta el bootcamp. Respondería la pregunta: _¿Qué tan transparentes y verificables son los datos disponibles?_
 Variables:
-* Datos auditables: Indicadores y resultados con auditoría o verificación independiente.
-* Testimonios verificados: Experiencias validadas de estudiantes y egresados.
-* Revisión independiente: Análisis de expertos académicos o sectoriales externos.
+* **Datos auditables:** Indicadores y resultados con auditoría o verificación independiente.
+* **Testimonios verificados:** Experiencias validadas de estudiantes y egresados.
+* **Revisión independiente:** Análisis de expertos académicos o sectoriales externos.
 
 
 # _Versiones anteriores:_
