@@ -49,7 +49,7 @@ Examina en profundidad los elementos centrales de la experiencia formativa provi
 Variables:
 * **Plan de Estudios:** Temas, profundidad y duración del programa formativo.
 * **Enfoque educativo:** Métodos y balance teórico-práctico de enseñanza.
-* **Equipo docente:** Perfil y experiencia del claustro.
+* **Equipo docente:** Perfil y experiencia del los docentes/instructores.
 ### 4. Acompañamiento:
 Explora la mentoría y apoyo que se brinda al estudiante durante el proceso de formación y al graduarse. Respondería la pregunta: _¿Qué tipo de guía y soporte recibe el estudiante?_
 
