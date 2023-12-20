@@ -31,20 +31,15 @@
 
 ## Dimensiones:
 ## Efectividad:
-Mide los resultados tangibles del bootcamp respecto a la empleabilidad y remuneraciones de sus egresados. Respondería la pregunta: 
-* ¿En cuánto tiempo consiguen trabajo los egresados y cuánto ganan?
+Mide los resultados tangibles del bootcamp respecto a la empleabilidad y remuneraciones de sus egresados. Respondería la pregunta: _¿En cuánto tiempo consiguen trabajo los egresados y cuánto ganan?_
 ## Inversión:
-Analiza los costos totales del programa y opciones de financiamiento disponibles. Respondería la pregunta: 
-* ¿Cuánto cuesta el programa y qué apoyos económicos existen?
+Analiza los costos totales del programa y opciones de financiamiento disponibles. Respondería la pregunta: _¿Cuánto cuesta el programa y qué apoyos económicos existen?_
 ## Formación:
-Examina en profundidad los elementos centrales de la experiencia formativa provista. Respondería la pregunta: 
-* ¿Cómo es el contenido, metodología y equipo docente?
+Examina en profundidad los elementos centrales de la experiencia formativa provista. Respondería la pregunta: _¿Cómo es el contenido, metodología y equipo docente?_
 ## Acompañamiento:
-Explora la mentoría y apoyo que se brinda al estudiante durante el proceso de formación y al graduarse. Respondería la pregunta: 
-* ¿Qué tipo de guía y soporte recibe el estudiante?
+Explora la mentoría y apoyo que se brinda al estudiante durante el proceso de formación y al graduarse. Respondería la pregunta: _¿Qué tipo de guía y soporte recibe el estudiante?_
 ## Confiabilidad:
-Evalúa el nivel de datos auditables, testimonios verificables y revisiones independientes con que cuenta el bootcamp. Respondería la pregunta: 
-* ¿Qué tan transparentes y verificables son los datos disponibles?
+Evalúa el nivel de datos auditables, testimonios verificables y revisiones independientes con que cuenta el bootcamp. Respondería la pregunta: _¿Qué tan transparentes y verificables son los datos disponibles?_
 
 
 # _Versiones anteriores:_
