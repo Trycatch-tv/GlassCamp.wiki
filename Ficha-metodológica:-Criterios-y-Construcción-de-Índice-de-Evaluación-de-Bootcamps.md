@@ -47,8 +47,8 @@ Evalúa el nivel de datos auditables, testimonios verificables y revisiones inde
 * ¿Qué tan transparentes y verificables son los datos disponibles?
 
 
-## _Versiones anteriores:
-## Resultados comprobables
+#  _Versiones anteriores:
+### Resultados comprobables
 Mide los resultados concretos del bootcamp en términos de empleabilidad, salarios, convenios con empresas y evidencias de proyectos de estudiantes. Categorías y variables:
 * Tasas de éxito (empleos conseguidos, salarios promedio logrados, velocidad de empleabilidad luego de graduación)
    * % empleabilidad después de 3 meses
@@ -63,7 +63,7 @@ Mide los resultados concretos del bootcamp en términos de empleabilidad, salari
    * Calificación promedio (1-5)
 * Proyectos finales disponibles:
    * Link a portfolio proyectos
-## Transparencia
+### Transparencia
 Evalúa la disponibilidad pública de información verificable sobre el bootcamp, incluyendo datos cuantitativos, redes sociales validadas y revisiones de terceros. Categorías y variables:
 * Datos públicos verificables:
    * % del índice con datos públicos
@@ -72,7 +72,7 @@ Evalúa la disponibilidad pública de información verificable sobre el bootcamp
 * Reviews de terceros integradas:
    * Número de reviews externos
    * Calificación promedio (1-5)
-## Experiencia formativa
+### Experiencia formativa
 Analiza aspectos cualitativos de la propuesta educativa como la metodología, el contenido, el equipo docente, apoyo para la inserción laboral y espacios de interacción. Categorías y variables:
 * Metodología y enfoque práctico:
    * Descripción del enfoque metodológico (uno a uno, grupal, autoaprendizaje)
@@ -90,7 +90,7 @@ Analiza aspectos cualitativos de la propuesta educativa como la metodología, el
 * Espacios de interacción y networking:
    * Descripción de espacios
    * Frecuencia de encuentros
-## Modelo y condiciones
+### Modelo y condiciones
 Describe el modelo operativo del bootcamp, incluyendo la modalidad de estudios, duración, requisitos de admisión y políticas (pagos, salida de programa, etc). Categorías y variables:
 * Políticas de pago y salida:
    * Costo total
