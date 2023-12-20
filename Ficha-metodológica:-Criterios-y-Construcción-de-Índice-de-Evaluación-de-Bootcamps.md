@@ -30,8 +30,8 @@ Variables:
 * **Networking:** Espacios de contacto con sector empresarial.
 * **Inserción Laboral:** Talleres y bolsas para apoyar colocación.
 * **Seguimiento:** Monitoreo de graduados para guiarlos.
-### 5. Confiabilidad:
-Evalúa el nivel de datos auditables, testimonios verificables y revisiones independientes con que cuenta el bootcamp. Respondería la pregunta: _¿Qué tan transparentes y verificables son los datos disponibles?_
+### 5. Transparencia:
+Evalúa la claridad, acceso público y trazabilidad de las políticas, procesos de admisión, estrategias de salida y resultados del programa, y del bootcamp en general.. Respondería la pregunta: _¿Qué tan transparentes y verificables son los datos disponibles?_
 
 Variables:
 * **Políticas, términos y condiciones:** Pruebas/criterios de entrada, condiciones de salida.
