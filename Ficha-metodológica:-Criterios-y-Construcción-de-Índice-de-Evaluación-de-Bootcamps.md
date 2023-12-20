@@ -59,7 +59,7 @@ Evalúa el nivel de datos auditables, testimonios verificables y revisiones inde
 Variables:
 * **Datos auditables:** Indicadores y resultados con auditoría o verificación independiente.
 * **Testimonios verificados:** Experiencias validadas de estudiantes y egresados.
-* **Revisión independiente:** Análisis de expertos académicos o sectoriales externos.
+* **Revisiones / Reviews independientes:** Análisis de expertos académicos o sectoriales externos.
 
 
 # _Versiones anteriores:_
