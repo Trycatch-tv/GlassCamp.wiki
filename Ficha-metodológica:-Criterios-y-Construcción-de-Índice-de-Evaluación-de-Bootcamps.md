@@ -62,7 +62,8 @@ Variables:
 Evalúa el nivel de datos auditables, testimonios verificables y revisiones independientes con que cuenta el bootcamp. Respondería la pregunta: _¿Qué tan transparentes y verificables son los datos disponibles?_
 
 Variables:
-* **Datos auditables:** Indicadores y resultados con auditoría o verificación independiente.
+* **Políticas, términos y condiciones:** Pruebas/criterios de entrada, condiciones de salida.
+* **Detalles del bootcamp:** Acerca de..., Historia, etc.
 * **Testimonios verificados:** Experiencias validadas de estudiantes y egresados.
 * **Revisiones / Reviews independientes:** Análisis de expertos académicos o sectoriales externos.
 
