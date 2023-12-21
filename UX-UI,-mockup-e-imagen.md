@@ -3,8 +3,7 @@
 - [Mockup - Wireframing Validador Bootcamps](https://www.figma.com/file/lFEk9s2xqzSTBwQxVg9Qm2/Wireframing?type=design&node-id=0-1&mode=design)
 - [FigJam sobre UX/UI](https://www.figma.com/file/Lv2xfIdTBKW7RvfCIRFUqF/UX%2FUI?type=whiteboard&node-id=0-1)
 - [Creador de Insignias](https://badge.design/)
-- [Backoffice -Dashboard - Mockups](https://github.com/Trycatch-tv/ValidadorBootcamp/files/13744206/Backoffice.-Dashboard.-.Mockups)
-
+- ![Backoffice -Dashboard - Mockups](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/d81818c6-3493-48e8-93b6-d97c325a9839)
 
 ## Links de referencia
 
