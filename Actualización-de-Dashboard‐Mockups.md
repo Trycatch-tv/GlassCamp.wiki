@@ -6,4 +6,5 @@
 ### Dashboard - Ranking
 
 
-![Dashboard-Ranking](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/1e0a25cc-cf90-4a52-886f-7f4e2d9496fb)
+![Dashboard-Ranking](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/febb8276-7eec-4b3d-a32c-53add2533d01)
+
