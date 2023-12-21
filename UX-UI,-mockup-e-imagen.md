@@ -14,8 +14,8 @@
 ## Backoffice/Dashboard - Mockups  
 ### Dashboard - Bootcamps:
 - Descripción:
-+ Crear el mockup del backoffice en la vista bootcamps (CRUD de bootcamps)
-+ Crear los componentes del administrador de bootcamps siguiendo la arquitectura del proyecto (Container, View)
+ Crear el mockup del backoffice en la vista bootcamps (CRUD de bootcamps)
+ Crear los componentes del administrador de bootcamps siguiendo la arquitectura del proyecto (Container, View)
 - Estructura del proyecto:
 
 `src/
@@ -27,8 +27,8 @@
 - Referencia
 
 - Criterios de aceptación:
-+ Evidenciar el mockup en el repositorio (archivo .excalidraw)
-+ Implementar el componente de acuerdo al mockup sin perder el alcance existente.
+ Evidenciar el mockup en el repositorio (archivo .excalidraw)
+ Implementar el componente de acuerdo al mockup sin perder el alcance existente.
 
 - Primera revisión:
 ![backoffice-bootcamps drawio](https://github.com/Trycatch-tv/ValidadorBootcamp-frontend/assets/122529721/1bfa69b4-e840-4b2d-89cb-f15dd48ccac3)
@@ -42,8 +42,8 @@ PD: Continuo con la tarea de ajustar para cumplir con los requerimientos.
 
 ### Dashoboard - Ranking
 - Descripción:
-+ Crear el mockup del backoffice en la vista administrar ranking
-+ Crear los componentes del administrador de ranking siguiendo la arquitectura del proyecto (Container, View)
+ Crear el mockup del backoffice en la vista administrar ranking
+ Crear los componentes del administrador de ranking siguiendo la arquitectura del proyecto (Container, View)
 - Estructura del proyecto:
 
 `src/
@@ -54,8 +54,8 @@ PD: Continuo con la tarea de ajustar para cumplir con los requerimientos.
                                ranking.backoffice.view.container.tsx`
 - Referencia
 - Criterios de aceptación
-+ Evidenciar el mockup en el repositorio (archivo .excalidraw)
-+ Implementar el componente de acuerdo al mockup sin perder el alcance existente.
+ Evidenciar el mockup en el repositorio (archivo .excalidraw)
+ Implementar el componente de acuerdo al mockup sin perder el alcance existente.
 
 - Primera revisión:
 
