@@ -12,19 +12,19 @@
 - [Ranking Forbes](https://www.forbes.com/advisor/education/best-coding-bootcamps/)
 
 ## Backoffice/Dashboard - Mockups  
-
-Descripción
+# Dashboard - Bootcamps:
+- Descripción
 Crear el mockup del backoffice en la vista bootcamps (CRUD de bootcamps)
 Crear los componentes del administrador de bootcamps siguiendo la arquitectura del proyecto (Container, View)
-Estructura del proyecto:
+- Estructura del proyecto:
 
-src/
+`src/
    feature/
          bootcamps/
                          /admin  
                                   admin.bootcamps.container.tsx
-                                  admin.bootcamps.view.container.tsx
-Referencia:
+                                  admin.bootcamps.view.container.tsx`
+- Referencia:
 Criterios de aceptación
 Evidenciar el mockup en el repositorio (archivo .excalidraw)
 Implementar el componente de acuerdo al mockup sin perder el alcance existente.
@@ -39,19 +39,19 @@ Ajustando según requerimientos.
 PD: Continuo con la tarea de ajustar para cumplir con los requerimientos.
 
 
-#Dashoboard - Ranking
-Descripción
+# Dashoboard - Ranking
+- Descripción
 Crear el mockup del backoffice en la vista administrar ranking
 Crear los componentes del administrador de ranking siguiendo la arquitectura del proyecto (Container, View)
-Estructura del proyecto:
+- Estructura del proyecto:
 
-src/
+`src/
    feature/
             backoffice/
                       ranking/ 
                                ranking.backoffice.container.tsx
-                               ranking.backoffice.view.container.tsx
-Referencia:
+                               ranking.backoffice.view.container.tsx`
+- Referencia:
 Criterios de aceptación
 Evidenciar el mockup en el repositorio (archivo .excalidraw)
 Implementar el componente de acuerdo al mockup sin perder el alcance existente.
