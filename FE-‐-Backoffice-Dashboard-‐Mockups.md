@@ -14,18 +14,16 @@ Criterios de aceptación
 Evidenciar el mockup en el repositorio (archivo .excalidraw)
 Implementar el componente de acuerdo al mockup sin perder el alcance existente.
 
-Primera revisión de Mockups de Bottcamps
+Primera revisión de Mockups de Bootcamps
 ![backoffice-bootcamps drawio](https://github.com/Trycatch-tv/ValidadorBootcamp-frontend/assets/122529721/1bfa69b4-e840-4b2d-89cb-f15dd48ccac3)
 
 
 Segunda revisón, ajustes del mockup de bottcamps:
-
 ![Bootcamps-Dashboard](https://github.com/Trycatch-tv/ValidadorBootcamp-frontend/assets/122529721/2a50a4fd-ac9b-49a2-a4e3-9ffecb250d8a)
 Ajustando según requerimientos.
 
 
 Mockups de Ranking:
-
 Descripción
 Crear el mockup del backoffice en la vista administrar ranking
 Crear los componentes del administrador de ranking siguiendo la arquitectura del proyecto (Container, View)
