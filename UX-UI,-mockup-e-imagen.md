@@ -12,7 +12,6 @@
 - [Ranking Forbes](https://www.forbes.com/advisor/education/best-coding-bootcamps/)
 
 ## Backoffice/Dashboard - Mockups  
-#Dashoboard - Bootcamps
 
 Descripción
 Crear el mockup del backoffice en la vista bootcamps (CRUD de bootcamps)
@@ -37,11 +36,10 @@ Primera revisión:
 Segunda revisión:
 ![Bootcamps-Dashboard](https://github.com/Trycatch-tv/ValidadorBootcamp-frontend/assets/122529721/2a50a4fd-ac9b-49a2-a4e3-9ffecb250d8a)
 Ajustando según requerimientos.
-
 PD: Continuo con la tarea de ajustar para cumplir con los requerimientos.
 
-#Dashoboard - Ranking
 
+#Dashoboard - Ranking
 Descripción
 Crear el mockup del backoffice en la vista administrar ranking
 Crear los componentes del administrador de ranking siguiendo la arquitectura del proyecto (Container, View)
