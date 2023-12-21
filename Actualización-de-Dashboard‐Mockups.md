@@ -1,8 +1,8 @@
 ### Dashboard - Bootcamps
 
-![Dashboard-Bootacamps-v2 drawio](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/a41d2ae5-2c47-45aa-b433-16cfc68d4d13)
+![Dashboard-Bootacamps-v2](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/7181ed1e-69ff-4e02-bbed-107b6d53c233)
 
 
 ### Dashboard - Ranking
 
-![Dashboard-Ranking](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/57943da4-c688-4431-9a1a-9afe0032d031)
+![Dashboard-Ranking](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/db4ad73b-03fb-4f18-b0c8-1d55280c9494)
