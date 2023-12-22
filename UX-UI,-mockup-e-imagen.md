@@ -3,7 +3,6 @@
 - [Mockup - Wireframing Validador Bootcamps](https://www.figma.com/file/lFEk9s2xqzSTBwQxVg9Qm2/Wireframing?type=design&node-id=0-1&mode=design)
 - [FigJam sobre UX/UI](https://www.figma.com/file/Lv2xfIdTBKW7RvfCIRFUqF/UX%2FUI?type=whiteboard&node-id=0-1)
 - [Creador de Insignias](https://badge.design/)
-- ![Ranking-View](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/6f017a9d-1b56-4347-b807-02c68e1c348f)
 
 
 ## Links de referencia
