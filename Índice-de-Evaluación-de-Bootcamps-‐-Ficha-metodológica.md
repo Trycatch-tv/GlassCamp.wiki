@@ -39,7 +39,7 @@ Variables:
 * Demanda laboral: Lista de empleadores interesados, perfiles y competencias requeridas por potenciales empleadores.
 
 
-### Transparencia
+### 5. Transparencia
 Evalúa facilidad de acceso y auditabilidad de la información provista por el bootcamp para generar certeza y confianza sobre todos los aspectos relevantes al tomar una decisión informada. Mira la claridad, acceso público y trazabilidad de las políticas, procesos de admisión, estrategias de salida y resultados del programa, y del bootcamp en general; así como opiniones de terceros. Respondería la pregunta: _¿Qué tan transparentes y verificables son los datos disponibles?_
 
 Variables:
@@ -48,6 +48,12 @@ Variables:
 * Testimonios Validados: Experiencias auditadas de estudiantes y egresados.
 * Revisiones Independientes: Análisis de expertos externos.
 
+### 6. Inversión
+Analiza los costos totales del programa y opciones de apoyo financiero disponibles a través de becas, descuentos, financiamiento y otras alternativas de pago. Respondería la pregunta: 
+
+Variables:
+* Costo total: Valor completo del programa.
+* Financiamiento Otorgado: Modalidades de financiamiento directo, becas, descuentos.
 
 
 ________
