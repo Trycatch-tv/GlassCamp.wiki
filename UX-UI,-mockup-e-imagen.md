@@ -30,14 +30,7 @@
  Evidenciar el mockup en el repositorio (archivo .excalidraw)
  Implementar el componente de acuerdo al mockup sin perder el alcance existente.
 
-- Primera revisión:
-![backoffice-bootcamps drawio](https://github.com/Trycatch-tv/ValidadorBootcamp-frontend/assets/122529721/1bfa69b4-e840-4b2d-89cb-f15dd48ccac3)
-
-
-- Segunda revisión:
-![Bootcamps-Dashboard](https://github.com/Trycatch-tv/ValidadorBootcamp-frontend/assets/122529721/2a50a4fd-ac9b-49a2-a4e3-9ffecb250d8a)
-Ajustando según requerimientos.
-PD: Continuo con la tarea de ajustar para cumplir con los requerimientos.
+![Dashboard-Bootacamps-v2](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/0f817661-80fa-4f7a-bb68-00e0ff7c85a2)
 
 
 ### Dashoboard - Ranking
@@ -57,8 +50,4 @@ PD: Continuo con la tarea de ajustar para cumplir con los requerimientos.
  Evidenciar el mockup en el repositorio (archivo .excalidraw)
  Implementar el componente de acuerdo al mockup sin perder el alcance existente.
 
-- Primera revisión:
-
-![Bootcamps-Dashboard-Ranking drawio](https://github.com/Trycatch-tv/ValidadorBootcamp-frontend/assets/122529721/b0ef737a-af32-4215-b454-0b96194f15d4)
-
-PD: Requiere seguir ajustando.
+![Dashboard-Ranking](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/c0578fd3-a7fc-4ab0-8ffe-bde29bbe94fd)
