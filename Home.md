@@ -27,3 +27,9 @@
 # GlassCamp el nuevo nombre de nuestro proyecto 
 [24/11/2023]
 ![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/ed900b0a-978a-473f-adee-a5663c7ddaf7)
+
+# Logo de GlassCamp elegido por la comunidad
+[21/12/2023]
+![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/fecaa05f-dcfc-439b-a329-30d9c034b024)
+
+![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/109525fa-522c-4048-81a0-cb1d8ddd1ab5)
