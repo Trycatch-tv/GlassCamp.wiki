@@ -31,6 +31,12 @@ Variables:
 * Equipo docente: Perfil, precepción de estudiantes y experiencia de los instructores.
 
 
+### 4. Ecosistema
+Evalúa la red de apoyo, alianzas estratégicas y vinculación del bootcamp con instituciones referentes del sector empresarial, educativo y gubernamental, así como la demanda de talento desde potenciales empleadores.
+
+Variables:
+* Sponsors: Instituciones y empresas aliadas que brindan apoyo y credibilidad.
+* Demanda laboral: Lista de empleadores interesados, perfiles y competencias requeridas por potenciales empleadores.
 
 ### 2. Inversión:
 Analiza los costos totales del programa y opciones de financiamiento disponibles. Respondería la pregunta: _¿Cuánto cuesta el programa y qué apoyos económicos existen?_
