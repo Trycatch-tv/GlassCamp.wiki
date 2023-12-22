@@ -13,4 +13,6 @@
 - [10 principios de usabilidad de Nielsen (con ejemplos)](https://diegoamorin.com/10-principios-usabilidad/)
 - [Los 58 mejores bootcamps](https://www.coursereport.com/best-coding-bootcamps)
 - [Ranking Forbes](https://www.forbes.com/advisor/education/best-coding-bootcamps/)
+
+- [Propuesta Paleta de Colores](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Paleta-de-colores)
 - [Propuestas Slogans de la Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Slogans-para-GlassCamp)
