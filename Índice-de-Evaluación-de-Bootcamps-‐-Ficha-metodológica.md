@@ -22,6 +22,16 @@ Variables:
 * Seguimiento: Monitoreo de graduados.
 * Comunidad: Red de egresados y grupos de apoyo.
 
+### 3. Formación
+Examina la estructura curricular, metodologías de enseñanza y calificación del personal docente, elementos centrales de la experiencia educativa provista por el bootcamp.
+
+Variables:
+* Plan de Estudios: Temas, profundidad, relevancia con el mercado y duración del programa formativo.
+* Enfoque educativo: Métodos, pedagogía adecuada y balance teórico-práctico de enseñanza.
+* Equipo docente: Perfil, precepción de estudiantes y experiencia de los instructores.
+
+
+
 ### 2. Inversión:
 Analiza los costos totales del programa y opciones de financiamiento disponibles. Respondería la pregunta: _¿Cuánto cuesta el programa y qué apoyos económicos existen?_
 
