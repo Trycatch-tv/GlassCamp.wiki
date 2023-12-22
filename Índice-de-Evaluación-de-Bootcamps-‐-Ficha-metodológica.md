@@ -3,12 +3,15 @@
 
 ## Dimensiones:
 ### 1. Efectividad:
-Mide los resultados tangibles del bootcamp respecto a la empleabilidad y remuneraciones de sus egresados. Respondería la pregunta: _¿En cuánto tiempo consiguen trabajo los egresados y cuánto ganan?_
+Evalúa los resultados tangibles del bootcamp con respecto a la velocidad de inserción laboral de sus egresados, remuneraciones logradas y roles de ingreso. Respondería la pregunta: _¿En cuánto tiempo consiguen trabajo los egresados y cuánto ganan?_
 
 Variables:
-* Tiempo para emplearse: Mide los meses promedio que un egresado tarda en colocarse laboralmente.
-* Tasa de egreso: Analiza % de estudiantes que completan el programa respecto a cupos iniciales.
-* Salario promedio: Registra el salario anual promedio de egresados colocados.
+* Tasa de egreso: Porcentaje de estudiantes que completan el programa.
+* Velocidad de empleabilidad: Mide los meses promedio en conseguir trabajo.
+* Primer rol conseguido: Cargo de ingreso más común
+* Salario promedio: Salario promedio de los egresados colocados
+
+
 ### 2. Inversión:
 Analiza los costos totales del programa y opciones de financiamiento disponibles. Respondería la pregunta: _¿Cuánto cuesta el programa y qué apoyos económicos existen?_
 
