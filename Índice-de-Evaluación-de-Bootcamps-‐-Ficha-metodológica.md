@@ -32,7 +32,7 @@ Examina la estructura curricular, metodologías de enseñanza y calificación de
 
 Variables:
 * Plan de Estudios: Temas, profundidad, relevancia con el mercado y duración del programa formativo.
-* Enfoque educativo: Métodos, pedagogía adecuada y balance teórico-práctico de enseñanza.
+* Enfoque educativo: Métodos, pedagogía adecuada, balance teórico-práctico de enseñanza, enfoque hacia proyectos.
 * Equipo docente: Perfil, precepción de estudiantes y experiencia de los instructores.
 
 **_Insignias/Badges:_**
