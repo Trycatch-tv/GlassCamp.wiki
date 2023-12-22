@@ -32,7 +32,7 @@ Variables:
 
 
 ### 4. Ecosistema
-Evalúa la red de apoyo, alianzas estratégicas y vinculación del bootcamp con instituciones referentes del sector empresarial, educativo y gubernamental, así como la demanda de talento desde potenciales empleadores. Respondería la pregunta: 
+Evalúa la red de apoyo, alianzas estratégicas y vinculación del bootcamp con instituciones referentes del sector empresarial, educativo y gubernamental, así como la demanda de talento desde potenciales empleadores. Respondería la pregunta: _¿Qué instituciones de peso respaldan al bootcamp y cuál es la demanda de talento desde empresas?_
 
 Variables:
 * Sponsors: Instituciones y empresas aliadas que brindan apoyo y credibilidad.
@@ -49,7 +49,7 @@ Variables:
 * Revisiones Independientes: Análisis de expertos externos.
 
 ### 6. Inversión
-Analiza los costos totales del programa y opciones de apoyo financiero disponibles a través de becas, descuentos, financiamiento y otras alternativas de pago. Respondería la pregunta: 
+Analiza los costos totales del programa y opciones de apoyo financiero disponibles a través de becas, descuentos, financiamiento y otras alternativas de pago. Respondería la pregunta: _¿Cuál es el costo y con qué apoyos financieros cuenta?_
 
 Variables:
 * Costo total: Valor completo del programa.
