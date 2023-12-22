@@ -21,3 +21,7 @@
 
 ## Opción 6:
 ![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/9cfd7fcc-7193-489f-a3dd-18090401e8e6)
+
+## Opción 7: 
+Paleta Opción N°: ___
+Logo Opción N°: ____
