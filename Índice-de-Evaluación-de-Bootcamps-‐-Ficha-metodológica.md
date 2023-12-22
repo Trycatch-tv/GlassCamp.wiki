@@ -5,7 +5,7 @@
 ### 1. Efectividad
 Evalúa los resultados tangibles del bootcamp con respecto a la velocidad de inserción laboral de sus egresados, remuneraciones logradas y roles de ingreso. Respondería la pregunta: _¿En cuánto tiempo consiguen trabajo los egresados y cuánto ganan?_
 
-Variables:
+### _Variables:_
 * Tasa de egreso: Porcentaje de estudiantes que completan el programa.
 * Velocidad de empleabilidad: Mide los meses promedio en conseguir trabajo.
 * Primer rol conseguido: Cargo de ingreso más común
