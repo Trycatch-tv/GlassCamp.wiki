@@ -2,7 +2,7 @@
 # Propuesta de Índice
 
 ## Dimensiones:
-### 1. Efectividad:
+### 1. Efectividad
 Evalúa los resultados tangibles del bootcamp con respecto a la velocidad de inserción laboral de sus egresados, remuneraciones logradas y roles de ingreso. Respondería la pregunta: _¿En cuánto tiempo consiguen trabajo los egresados y cuánto ganan?_
 
 Variables:
@@ -11,6 +11,16 @@ Variables:
 * Primer rol conseguido: Cargo de ingreso más común
 * Salario promedio: Salario promedio de los egresados colocados
 
+
+### 2. Acompañamiento
+Evalúa la ayuda para crecer integralmente durante el proceso de formación, insertarse en el mercado laboral y el soporte continuo posterior al estudiante para guiar su desarrollo profesional. 
+
+Variables:
+* Mentoría: Mecanismos de guía durante la formación.
+* Networking: Espacios de contacto con sector empresarial.
+* Inserción Laboral: Talleres y bolsas para apoyar la colocación.
+* Seguimiento: Monitoreo de graduados.
+* Comunidad: Red de egresados y grupos de apoyo.
 
 ### 2. Inversión:
 Analiza los costos totales del programa y opciones de financiamiento disponibles. Respondería la pregunta: _¿Cuánto cuesta el programa y qué apoyos económicos existen?_
