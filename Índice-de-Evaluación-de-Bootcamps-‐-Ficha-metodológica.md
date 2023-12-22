@@ -12,7 +12,7 @@ Evalúa los resultados tangibles del bootcamp con respecto a la velocidad de ins
 * Salario promedio: Salario promedio de los egresados colocados
 
 **_Insignias/Badges:_**
-* 
+* Top posicionador
 
 ### 2. Acompañamiento
 Evalúa la ayuda para crecer integralmente durante el proceso de formación, insertarse en el mercado laboral y el soporte continuo posterior al estudiante para guiar su desarrollo profesional.  Respondería la pregunta: _¿Qué tipo de guía y soporte recibe el estudiante?_
