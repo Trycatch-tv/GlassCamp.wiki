@@ -13,7 +13,7 @@ Variables:
 
 
 ### 2. Acompañamiento
-Evalúa la ayuda para crecer integralmente durante el proceso de formación, insertarse en el mercado laboral y el soporte continuo posterior al estudiante para guiar su desarrollo profesional. 
+Evalúa la ayuda para crecer integralmente durante el proceso de formación, insertarse en el mercado laboral y el soporte continuo posterior al estudiante para guiar su desarrollo profesional.  Respondería la pregunta: _¿Qué tipo de guía y soporte recibe el estudiante?_
 
 Variables:
 * Mentoría: Mecanismos de guía durante la formación.
@@ -23,7 +23,7 @@ Variables:
 * Comunidad: Red de egresados y grupos de apoyo.
 
 ### 3. Formación
-Examina la estructura curricular, metodologías de enseñanza y calificación del personal docente, elementos centrales de la experiencia educativa provista por el bootcamp.
+Examina la estructura curricular, metodologías de enseñanza y calificación del personal docente, elementos centrales de la experiencia educativa provista por el bootcamp. Respondería la pregunta: _¿Cómo es el contenido, la metodología y el equipo docente?_
 
 Variables:
 * Plan de Estudios: Temas, profundidad, relevancia con el mercado y duración del programa formativo.
@@ -32,12 +32,25 @@ Variables:
 
 
 ### 4. Ecosistema
-Evalúa la red de apoyo, alianzas estratégicas y vinculación del bootcamp con instituciones referentes del sector empresarial, educativo y gubernamental, así como la demanda de talento desde potenciales empleadores.
+Evalúa la red de apoyo, alianzas estratégicas y vinculación del bootcamp con instituciones referentes del sector empresarial, educativo y gubernamental, así como la demanda de talento desde potenciales empleadores. Respondería la pregunta: 
 
 Variables:
 * Sponsors: Instituciones y empresas aliadas que brindan apoyo y credibilidad.
 * Demanda laboral: Lista de empleadores interesados, perfiles y competencias requeridas por potenciales empleadores.
 
+
+### Transparencia
+Evalúa facilidad de acceso y auditabilidad de la información provista por el bootcamp para generar certeza y confianza sobre todos los aspectos relevantes al tomar una decisión informada. Mira la claridad, acceso público y trazabilidad de las políticas, procesos de admisión, estrategias de salida y resultados del programa, y del bootcamp en general; así como opiniones de terceros. Respondería la pregunta: _¿Qué tan transparentes y verificables son los datos disponibles?_
+
+Variables:
+* Reglas y Condiciones: Requisitos de admisión, condiciones de salida, permanencia.
+* Información General: Canales de contacto, descripción programa.
+* Testimonios Validados: Experiencias auditadas de estudiantes y egresados.
+* Revisiones Independientes: Análisis de expertos externos.
+
+
+
+________
 ### 2. Inversión:
 Analiza los costos totales del programa y opciones de financiamiento disponibles. Respondería la pregunta: _¿Cuánto cuesta el programa y qué apoyos económicos existen?_
 
