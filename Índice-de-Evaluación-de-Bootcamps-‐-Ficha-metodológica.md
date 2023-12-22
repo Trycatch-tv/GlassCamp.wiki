@@ -80,9 +80,10 @@ ________
 # Fuentes de información:
 ## Primarias:
 * página web del bootcamp (si la tiene)
+* redes sociales (si las tiene)
 * brochure en pdf o en físico (si lo tiene)
 * documentos de políticas, términos y condiciones.
-* otra multimedia (audios, videos, podcasts...)
+* otra multimedia (si los tiene: audios, videos, podcasts...)
 
 ## Secundarias:
 * directorios, listados o rankings de otras entidades
