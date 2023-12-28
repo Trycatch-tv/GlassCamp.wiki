@@ -19,6 +19,6 @@
 - [Propuesta Paleta de Colores](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Paleta-de-colores)
 - [Propuestas Slogans de la Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Slogans-para-GlassCamp)
 
-![Tipografía brand](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/b465c556-7541-4568-b18e-6c120ec0480f)
+![Tipografía brand](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Tipograf%C3%ADa-brand)
 
 
