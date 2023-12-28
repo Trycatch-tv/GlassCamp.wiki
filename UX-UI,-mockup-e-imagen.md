@@ -5,6 +5,7 @@
 - [Creador de Insignias](https://badge.design/)
 - [Manual de Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Manual-de-marca-para-el-validador-de-bootcamps)
 - [Prisma Identidad de Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Prisma-de-la-identidad-de-marca)
+- [Mockups Dashboard Figma](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Mockus%E2%80%90Dashboard-Figma)
 - [Mockup RankingView](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Mockups%E2%80%90-RankingView)
 
 ## Links de referencia
