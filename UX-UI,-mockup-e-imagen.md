@@ -7,6 +7,7 @@
 - [Prisma Identidad de Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Prisma-de-la-identidad-de-marca)
 - [Mockups Dashboard Figma](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Mockus%E2%80%90Dashboard-Figma)
 - [Mockup RankingView](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Mockups%E2%80%90-RankingView)
+- [Mockup RankingView](https://www.figma.com/file/5HGa3BxBxOtvRmIbymiAi0/Marca?type=design&t=cL6ee2Qa21SOmR96-6)
 
 ## Links de referencia
 
