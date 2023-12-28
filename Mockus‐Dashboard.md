@@ -1,0 +1,1 @@
+https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Mockus%E2%80%90Dashboard-Figma
