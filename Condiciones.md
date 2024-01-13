@@ -8,3 +8,25 @@
 - Al crear el programa del bootcamp dentro de la plataforma tiene 2 opciones:
     - Opción 1: Cargar el pdf con el contenido del programa y mostrar el mismo (asociando un File al programa en el registro)
     - Opción 2: Crear el programa usando la plataforma (dejando sin asociar un File en el registro)
+
+
+## Bootcamp
+
+Estructura de los bootcamps
+
+```
+Bootcamp
+  - Programas
+      - Content (PDF)
+      - Programs
+ - Sucursales 
+```
+
+```mermaid
+graph TD
+A-->B;
+A-->C;
+B-->D;
+C-->D;
+```
+
