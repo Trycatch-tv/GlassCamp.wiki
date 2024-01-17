@@ -3,13 +3,13 @@
 
 Simplificando (me hizo correr hoy don Julián, esto lo debo revisarlo):
 
-## Resultados Verificados (40%)
+## 1. Resultados Verificados (40%)
 - Tasas de éxito: total inscritos, graduados y ubicados
 - Tiempo inserción: promedio en conseguir trabajo relacionado
 - Salarios y roles logrados: salario y rol de ingreso promedio
 - Costo vs Retorno: inversión requerida vs retribución
 
-## Experiencia Formativa (30%)
+## 2. Experiencia Formativa (30%)
 ### Antes:
 - Requisitos de ingreso
 - Proceso de admisión
@@ -25,7 +25,7 @@ Simplificando (me hizo correr hoy don Julián, esto lo debo revisarlo):
 - Talleres de inserción laboral (N/A, poco, aceptable, excelente)
 - Contacto con empresas (N/A, poco, aceptable, excelente)
 
-## Confianza (30%)
+## 3. Confianza (30%)
 ### Transparencia:
 - Términos y condiciones (N/A, confusos, aceptables, excelentes)
 - Requisitos de admisión (N/A, confusos, aceptables, excelentes)
