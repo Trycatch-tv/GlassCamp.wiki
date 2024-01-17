@@ -21,7 +21,6 @@ Simplificando (me hizo correr hoy don Julián, esto lo debo revisarlo):
 - Después: Contacto con empresas (N/A, poco, aceptable, excelente)
 
 ## 3. Confianza (30%)
-### Transparencia:
 - Transparencia: Términos y condiciones (N/A, confusos, aceptables, excelentes)
 - Transparencia: Requisitos de admisión (N/A, confusos, aceptables, excelentes)
 - Transparencia: Canales de contacto (N/A, confusos, aceptables, excelentes)
