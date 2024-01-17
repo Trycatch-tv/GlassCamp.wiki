@@ -3,7 +3,7 @@
 
 Simplificando (me hizo correr hoy don Julián, esto lo debo revisarlo):
 
-## 1. Resultados Verificados (40%)
+## 1. Resultados Verificados (50%)
 - Tasas de éxito: total inscritos, graduados y ubicados
 - Tiempo inserción: promedio en conseguir trabajo relacionado
 - Salarios y roles logrados: salario y rol de ingreso promedio
@@ -20,7 +20,7 @@ Simplificando (me hizo correr hoy don Julián, esto lo debo revisarlo):
 - Después: Talleres de inserción laboral (N/A, poco, aceptable, excelente)
 - Después: Contacto con empresas (N/A, poco, aceptable, excelente)
 
-## 3. Confianza (30%)
+## 3. Confianza (20%)
 - Transparencia: Términos y condiciones (N/A, confusos, aceptables, excelentes)
 - Transparencia: Requisitos de admisión (N/A, confusos, aceptables, excelentes)
 - Transparencia: Canales de contacto (N/A, confusos, aceptables, excelentes)
