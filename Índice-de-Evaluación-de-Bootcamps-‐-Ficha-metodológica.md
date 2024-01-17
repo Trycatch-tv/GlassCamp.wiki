@@ -4,7 +4,7 @@
 Simplificando (me hizo correr hoy don Julián, esto lo debo revisarlo):
 
 ## 1. Resultados Verificados (50%)
-- Tasas de éxito: total inscritos, graduados y ubicados
+- Tasas de éxito: total inscritos, graduados y ubicados. O (promedio de ubicados de cada cohorte / promedio de cupos ofertados por cohorte) * 100
 - Tiempo inserción: promedio en conseguir trabajo relacionado
 - Salarios y roles logrados: salario y rol de ingreso promedio
 - Costo vs Retorno: inversión requerida vs retribución
