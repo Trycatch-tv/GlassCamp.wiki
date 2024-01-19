@@ -38,16 +38,6 @@ La tipografía de la marca debe utilizarse en todos los materiales de comunicaci
 <h2 align="center">Aprobación de la marca</h2>
 Cualquier cambio en la identidad visual de la marca debe ser aprobado por el equipo de marca del validador de bootcamps, en este caso, los organizadores de Dev Latam y Try Catch.tv.
 
-<h3 align="center">Slogans:</h3>
-* Encuentra el bootcamp que se adapta a ti.
-* Valida y compara bootcamps de programación.
-
-<h3 align="center">Ejemplos de uso de la marca</h3>
-A continuación se muestran algunos ejemplos de cómo se puede utilizar la marca del validador de bootcamps en los materiales de comunicación:
-* En el sitio web: El logotipo debe colocars* e en la parte superior de la página de inicio y en todas las páginas internas del sitio web. Los colores de la marca deben utilizarse en el diseño del sitio web, como en el fondo, los botones y el texto. La tipografía de la marca debe utilizarse en todos los elementos de texto del sitio web.
-* En el marketing: El logotipo debe utilizarse en todos los materiales de marketing, como folletos, carteles y anuncios. Los colores de la marca deben utilizarse en el diseño de los materiales de marketing. La tipografía de la marca debe utilizarse en todos los elementos de texto de los materiales de marketing.
-* En las redes sociales: El logotipo debe utilizarse en todas las cuentas de redes sociales del validador de bootcamps. Los colores de la marca deben utilizarse en el diseño de las cuentas de redes sociales. La tipografía de la marca debe utilizarse en todos los elementos de texto de las cuentas de redes sociales.
-
 <h2 align="center">Conclusiones</h2>
 Este manual de marca proporciona las directrices para el desarrollo y uso de la marca del validador de bootcamps. Al seguir estas directrices, se puede garantizar que la marca del validador sea coherente, efectiva y relevante para su público objetivo.
 
