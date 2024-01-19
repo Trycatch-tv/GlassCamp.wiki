@@ -59,3 +59,8 @@ Implementar el componente de acuerdo al mockup sin perder el alcance existente.
 
 ![Dashboard-Reports](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/d490132f-e940-4950-9483-7e0d901a6a41)
 
+
+
+### Ranking-View
+
+![Ranking-RankingView](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/42864670-8b2c-4bc9-b8f5-c145346127dd)
