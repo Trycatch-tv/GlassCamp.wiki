@@ -16,6 +16,5 @@
 - [10 principios de usabilidad de Nielsen (con ejemplos)](https://diegoamorin.com/10-principios-usabilidad/)
 - [Los 58 mejores bootcamps](https://www.coursereport.com/best-coding-bootcamps)
 - [Ranking Forbes](https://www.forbes.com/advisor/education/best-coding-bootcamps/)
-
-[Tipògrafía para logos](https://es.wix.com/blog/2022/05/tipografias-para-logos)
-[Tipografía ejemplos](https://brandemia.org/personalidad-tipografica-aplicada-a-las-marcas-que-fuente-elegir)
+- [Tipografía para logos](https://es.wix.com/blog/2022/05/tipografias-para-logos)
+- [Tipografía ejemplos](https://brandemia.org/personalidad-tipografica-aplicada-a-las-marcas-que-fuente-elegir)
