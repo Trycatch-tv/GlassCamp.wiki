@@ -51,38 +51,6 @@ A continuación se muestran algunos ejemplos de cómo se puede utilizar la marca
 <h2 align="center">Conclusiones</h2>
 Este manual de marca proporciona las directrices para el desarrollo y uso de la marca del validador de bootcamps. Al seguir estas directrices, se puede garantizar que la marca del validador sea coherente, efectiva y relevante para su público objetivo.
 
-<h2 align="center">Propuestas:</h2> 
-
-<h3 align="center">Logo 1:</h3>  
-<p align="center">
-<img src="https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/10f9b3ee-a160-4c33-847d-978c84961fee"
-</p>
-
-<h3 align="center">Paleta de colores 1:</h3> 
-<p align="center">
-<img src="https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/079e5c59-f0de-4d89-b16b-2218aedac86d"
-</p>
-
-<h3 align="center">Logo 2:</h3>
-<p align="center">
-<img src="https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/932c92db-860f-4d41-91f6-75fdec636190"
-</p>
-
-<h3 align="center">Paleta de colores 2:</h3> 
-<p align="center">
-<img src="https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/c554d81c-aef4-420a-b942-e6cab36c80ea"
-</p>
-
-<h3 align="center">Logo 3:</h3>
-<p align="center">
-<img src="https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/f8be1e1d-8f94-4b9e-a572-23b962e79146"
-</p>
-
-<h3 align="center">Paleta de colores 3:</h3>
-<p align="center">
-<img src="https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/014f2408-e170-4493-aa4c-e65a9e2e968b"
-</p>
-
 <h1 align="center">
 Diseño del sitio web
 <h1>
