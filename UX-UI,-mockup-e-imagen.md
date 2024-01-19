@@ -17,3 +17,5 @@
 - [Los 58 mejores bootcamps](https://www.coursereport.com/best-coding-bootcamps)
 - [Ranking Forbes](https://www.forbes.com/advisor/education/best-coding-bootcamps/)
 
+https://es.wix.com/blog/2022/05/tipografias-para-logos
+https://brandemia.org/personalidad-tipografica-aplicada-a-las-marcas-que-fuente-elegir
