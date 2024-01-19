@@ -9,7 +9,6 @@
 - [Marca, paleta y Tipografía](https://www.figma.com/file/5HGa3BxBxOtvRmIbymiAi0/Marca?type=design&t=cL6ee2Qa21SOmR96-6)
 - [Propuesta Logo de la Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Propuesta-Logo-de-la-Marca)
 - [Propuesta Paleta de Colores](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Paleta-de-colores)
-- [Propuestas Slogans de la Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Slogans-para-GlassCamp)
 
 ## Links de referencia
 
