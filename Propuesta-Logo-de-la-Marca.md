@@ -4,6 +4,4 @@
 
 
 
-### Tipografía:
-https://es.wix.com/blog/2022/05/tipografias-para-logos
-https://brandemia.org/personalidad-tipografica-aplicada-a-las-marcas-que-fuente-elegir
+
