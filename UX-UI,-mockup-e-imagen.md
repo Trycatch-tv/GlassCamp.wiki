@@ -7,14 +7,13 @@
 - [Mockups Dashboard Figma](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Mockus%E2%80%90Dashboard-Figma)
 - [Mockup RankingView](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Mockups%E2%80%90-RankingView)
 - [Marca, paleta y Tipografía](https://www.figma.com/file/5HGa3BxBxOtvRmIbymiAi0/Marca?type=design&t=cL6ee2Qa21SOmR96-6)
+- [Propuesta Logo de la Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Propuesta-Logo-de-la-Marca)
+- [Propuesta Paleta de Colores](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Paleta-de-colores)
+- [Propuestas Slogans de la Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Slogans-para-GlassCamp)
 
 ## Links de referencia
 
 - [10 principios de usabilidad de Nielsen (con ejemplos)](https://diegoamorin.com/10-principios-usabilidad/)
 - [Los 58 mejores bootcamps](https://www.coursereport.com/best-coding-bootcamps)
 - [Ranking Forbes](https://www.forbes.com/advisor/education/best-coding-bootcamps/)
-- [Propuesta Logo de la Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Propuesta-Logo-de-la-Marca)
-
-- [Propuesta Paleta de Colores](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Paleta-de-colores)
-- [Propuestas Slogans de la Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Slogans-para-GlassCamp)
 
