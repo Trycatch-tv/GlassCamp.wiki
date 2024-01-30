@@ -3,6 +3,7 @@
 - [Mockup - Wireframing Validador Bootcamps](https://www.figma.com/file/lFEk9s2xqzSTBwQxVg9Qm2/Wireframing?type=design&node-id=0-1&mode=design)
 - [FigJam sobre UX/UI](https://www.figma.com/file/Lv2xfIdTBKW7RvfCIRFUqF/UX%2FUI?type=whiteboard&node-id=0-1)
 - [Creador de Insignias](https://badge.design/)
+- [Figma GlassCamp](https://www.figma.com/file/5HGa3BxBxOtvRmIbymiAi0/Marca-GlassCamp?type=design&node-id=0%3A1&mode=dev)
 - [Manual de Marca](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Manual-de-marca-para-el-validador-de-bootcamps)
 - [Mockups Dashboard Figma](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki/Mockus%E2%80%90Dashboard-Figma)
 - [Marca, paleta y Tipografía](https://www.figma.com/file/5HGa3BxBxOtvRmIbymiAi0/Marca?type=design&t=cL6ee2Qa21SOmR96-6)
