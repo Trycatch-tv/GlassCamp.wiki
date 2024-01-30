@@ -37,7 +37,7 @@
 ![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/109525fa-522c-4048-81a0-cb1d8ddd1ab5)
 
 
-Ejemplo de tabal de tópicos:
+Ejemplo de tabla de contenido:
 
 # [Project] Wiki Template
 
