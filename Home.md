@@ -2,8 +2,6 @@
 
 - [Landing Page Validador de Bootcamps](https://trycatch.dmhosting.com.co/)
 - [Playlist de las transmisiones](https://www.youtube.com/playlist?list=PL4LOq_2-aO29ZjtMGuJPDFv-hePELDHQk)
-- [Ejemplo de títulos para Wiki de proyecto](https://github.com/shekhargulati/project-wiki-template)
-- [Detalles de un buen Reame de proyecto](https://github.com/PurpleBooth/a-good-readme-template)
 
 ## Demos
 
@@ -38,6 +36,8 @@
 
 
 Ejemplo de tabla de contenido:
+- [Ejemplo de títulos para Wiki de proyecto](https://github.com/shekhargulati/project-wiki-template)
+- [Detalles de un buen Reame de proyecto](https://github.com/PurpleBooth/a-good-readme-template)
 
 # [Project] Wiki Template
 
