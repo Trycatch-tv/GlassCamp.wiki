@@ -2,7 +2,7 @@
 
 - [Landing Page Validador de Bootcamps](https://trycatch.dmhosting.com.co/)
 - [Playlist de las transmisiones](https://www.youtube.com/playlist?list=PL4LOq_2-aO29ZjtMGuJPDFv-hePELDHQk)
-
+[Ejemplo de temas para Wiki de proyecto](https://github.com/shekhargulati/project-wiki-template)
 ## Demos
 
 ### Frontend
