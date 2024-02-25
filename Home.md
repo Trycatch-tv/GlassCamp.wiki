@@ -55,3 +55,14 @@ The structure of the repository is as shown below:
 
 ![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/109525fa-522c-4048-81a0-cb1d8ddd1ab5)
 
+
+# Distribución del logo de GlassCamp
+![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/69f56938-4309-45b8-b433-19f76d14fe6d)
+
+# Colores del logo de GlassCamp
+![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/75e22f75-7594-4b12-9448-b03c88f32b8a)
+
+# Logo de GlassCamp seleccionado por la comunidad
+![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/3951903/89afe978-e264-48d2-aa81-424c1312f41c)
+
+
