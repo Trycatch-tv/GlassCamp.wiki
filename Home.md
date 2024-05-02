@@ -21,7 +21,7 @@ The structure of the repository is as shown below:
 
 ## Links de interés
 
-- [Landing Page Validador de Bootcamps](https://trycatch.dmhosting.com.co/)
+- [Landing Page Validador de Bootcamps](https://github.com/Trycatch-tv/ValidadorBootcamp/wiki) (en proceso)
 - [Playlist de las transmisiones](https://www.youtube.com/playlist?list=PL4LOq_2-aO29ZjtMGuJPDFv-hePELDHQk)
 
 ## Demos
