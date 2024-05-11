@@ -1,10 +1,13 @@
 <h2 align="center">Introducción</h2>
 Un manual de marca es un documento que recoge las directrices y comportamientos de la imagen corporativa de una empresa o negocio. Este documento es esencial para garantizar la correcta aplicación del logotipo y su simbología en todos los soportes, tanto gráficos, físicos, audiovisuales o interactivos. Algunos de los elementos que suelen incluirse en un manual de marca son:
+
+
 * Filosofía y valores de la marca: Define la misión, visión y valores de la empresa, así como su personalidad y tono de comunicación.
 * Arquitectura de logo: Detalla la construcción o proporciones del logotipo.
 * Variantes o versiones del logo: Incluye diferentes versiones del logotipo, como positivo, negativo, en escala de grises, etc.
 * Reserva y reducción: Establece el área de blanco alrededor del logotipo y los tamaños mínimos a los que podrá escalarse el logo.
 * Usos correctos e incorrectos: Define cómo debe y no debe utilizarse el logotipo en diferentes contextos y materiales.
+
 Además, un manual de marca puede abordar otros aspectos como la paleta de colores, las tipografías, los estilos visuales, las aplicaciones de marca, entre otros. En resumen, un manual de marca es una herramienta esencial para mantener la coherencia y consistencia en la comunicación visual de una marca, garantizando que todos los elementos gráficos y visuales se utilicen de manera adecuada y coherente en todos los medios y soportes.
 Este manual de marca establece las directrices para el desarrollo y uso de la marca del validador de bootcamps Dev Latam y Try Catch.tv. El objetivo de este manual es garantizar que la marca del validador sea coherente, efectiva y relevante para su público objetivo.
 
@@ -48,6 +51,7 @@ Diseño del sitio web
 En base a la identidad de la marca definida anteriormente, se propone el siguiente diseño para el sitio web:
 <h2 align="center">Página de inicio</h2>
 La página de inicio del sitio web debe ser clara y concisa, y debe proporcionar a los usuarios una visión general de lo que ofrece el sitio. La página debe incluir los siguientes elementos:
+
 * Un encabezado que destaque el nombre del sitio y su propósito.
 * Una llamada a la acción que invite a los usuarios a aprender más sobre el sitio.
 * Una breve descripción de los servicios que ofrece el sitio.
@@ -55,6 +59,7 @@ La página de inicio del sitio web debe ser clara y concisa, y debe proporcionar
 
 <h2 align="center">Lista de bootcamps</h2>
 La lista de bootcamps debe ser fácil de navegar y debe permitir a los usuarios encontrar bootcamps que cumplan con sus criterios. La lista debe incluir los siguientes elementos:
+
 * Un título que indique el tema del bootcamp.
 * Una descripción breve del bootcamp.
 * Una calificación de los bootcamps.
@@ -62,6 +67,7 @@ La lista de bootcamps debe ser fácil de navegar y debe permitir a los usuarios 
 
 <h2 align="center">Perfil del bootcamp</h2>
 El perfil del bootcamp debe proporcionar a los usuarios información detallada sobre el bootcamp. El perfil debe incluir los siguientes elementos:
+
 * Un título que indique el nombre del bootcamp.
 * Una descripción detallada del bootcamp.
 * Los requisitos de entrada al bootcamp.
@@ -71,6 +77,7 @@ El perfil del bootcamp debe proporcionar a los usuarios información detallada s
 
 <h2 align="center">Cuenta de usuario</h2>
 La cuenta de usuario debe permitir a los usuarios crear una cuenta y gestionar su perfil. La cuenta de usuario debe incluir los siguientes elementos:
+
 * Un formulario de registro.
 * Un perfil de usuario.
 * Una lista de bootcamps favoritos.
