@@ -105,3 +105,23 @@ La implementación de la identidad de la marca en el sitio web se puede realizar
 
 ### Imágenes:
  Las imágenes se pueden utilizar en la página de inicio, en la lista de bootcamps, en el perfil del bootcamp y en otros lugares del sitio web.
+
+![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/6459fe60-29b7-4e86-a1bc-d3c76f7a27e4)
+
+
+![image](https://github.com/Trycatch-tv/ValidadorBootcamp/assets/122529721/c34e7a89-32a2-49a5-bab9-87b010957b82)
+
+Propuestas para Slogans GlassCamp:
+"GlassCamp: Encuentra la educación tecnológica que te mereces"
+
+"GlassCamp: Donde la Tecnología se Convierte en Oportunidades"
+
+"GlassCamp: Forjando Futuros Tecnológicos"
+
+"GlassCamp: Descubre tu Potencial Tecnológico"
+
+Encuentra el bootcamp perfecto para ti 
+
+Aprende hoy, trabaja mañana
+
+Encuentra el bootcamp perfecto para ti y comienza tu carrera en tecnología
